@@ -1,24 +1,23 @@
-# La boda de Carlos
+<h1 align="center">💍 Carlos se casa</h1>
 
-Web estática preparada para GitHub Pages.
+<p align="center"><em>Contra todo pronóstico.</em></p>
 
-El archivo `qr-boda-carlos.png` contiene el código QR listo para imprimir y dirige a la web publicada.
-El archivo `qr-boda-carlos-a4.pdf` incluye 24 copias en una hoja A4 con guías de corte.
-El archivo `qr-boda-carlos-a4-12.pdf` incluye 12 copias grandes de 55 mm en una hoja A4.
+<p align="center">
+  <img src="WhatsApp%20Image%202026-09-14%20at%2018.13.28.jpeg" width="260" alt="Carlos sonriendo con gesto sospechosamente confiado">
+</p>
 
-## Añadir el video
+<p align="center">
+  <a href="https://youtu.be/AWPFMQTANFo"><strong>▶ Ver el vídeo en YouTube</strong></a>
+  ·
+  <a href="https://snake12doc.github.io/videoBodaCarlos/"><strong>🕵️ Abrir el expediente</strong></a>
+</p>
 
-1. Entra en [YouTube Studio](https://studio.youtube.com/).
-2. Pulsa **Crear > Subir videos** y elige `2026-09-14 12.19.36.mp4`.
-3. En **Visibilidad**, selecciona **No listado**. No selecciones **Privado**, porque el reproductor de la web no podría mostrarlo a los invitados.
-4. Copia la URL del video. En una URL como `https://youtu.be/ABC123xyz`, el identificador es `ABC123xyz`.
-5. En `index.html`, sustituye `PON_AQUI_EL_ID` por ese identificador.
+Para la boda de Carlos, sus amigos reunieron un vídeo homenaje y unas cuantas fotos comprometedoras en un expediente de investigación. Hay disfraces, kebabs y testigos dispuestos a declarar que siempre lo vieron venir.
 
-## Publicar en GitHub Pages
+### Dentro del expediente
 
-1. Crea un repositorio en GitHub y sube estos archivos. El MP4 está excluido mediante `.gitignore`.
-2. En el repositorio, abre **Settings > Pages**.
-3. En **Build and deployment**, selecciona **Deploy from a branch**.
-4. Elige la rama `main`, la carpeta `/ (root)` y pulsa **Save**.
+- **El vídeo de la boda.** La prueba principal: explica, o al menos lo intenta, cómo hemos llegado hasta aquí.
+- **El archivo fotográfico.** Una galería de fotos ampliables con sus correspondientes pies de foto, que la defensa ha preferido no comentar.
+- **El QR de los invitados.** Un [código que lleva a la web](qr-boda-carlos.png), también en hojas A4 con [24 copias](qr-boda-carlos-a4.pdf) o [12 copias grandes](qr-boda-carlos-a4-12.pdf).
 
-La web aparecerá en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPOSITORIO/`.
+> **Veredicto:** culpable de habernos hecho felices. ¡Que seáis muy felices juntos!
